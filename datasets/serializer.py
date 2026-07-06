@@ -9,7 +9,7 @@ class DatasetSerializer(serializers.ModelSerializer):
         fields = ["id","name","description","file","created_at","row_count","column_count"]
         read_only_fields = ["id","created_at","row_count","column_count"]
 
-class DatasetPreviewSerializer(serializers.serializer):
+class DatasetPreviewSerializer(serializers.Serializer):
     id= serializers.IntegerField()
     name = serializers.CharField()
     row_count = serializers.IntegerField()

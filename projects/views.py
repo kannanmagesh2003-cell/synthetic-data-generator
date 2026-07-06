@@ -31,9 +31,7 @@ class ProjectDetailView(generics.RetrieveAPIView):
     def get_queryset(self):
         return Project.objects.filter(
             user=self.request.user
-        )
-
-
+        ) 
 
     
 class ProjectUpdateView(generics.UpdateAPIView):
