@@ -42,7 +42,7 @@ INSTALLED_APPS = [
     'rest_framework',
     'projects',
     'datasets',
-    'schema',
+    
     
 ]
 REST_FRAMEWORK = {
